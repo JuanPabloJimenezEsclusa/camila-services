@@ -210,7 +210,7 @@ subprojects {
   ext {
     springBootVersion = '4.2.0'
     springFrameworkVersion = '6.2.11'
-    springCloudVersion = '2025.1.5'
+    springCloudVersion = '2026.0.0'
     springBootAdminVersion = '4.1.5'
 
     // Observability

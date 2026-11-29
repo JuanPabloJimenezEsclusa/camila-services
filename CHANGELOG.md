@@ -5,16 +5,1178 @@ Changelog of camila-services.
 ## Unreleased
 ### No issue
 
-**ci: pin ubuntu-24.04 runners for mutation, behaviour and sonarqube**
+**chore(deps): update require upper bound deps**
 
- * ubuntu-latest is migrating to Ubuntu 26.04 (Oct 19 - Nov 19, 2026) and
- * those jobs intermittently fail on the new image. GitHub documents
- * ubuntu-24.04 as the mitigation. Same code passes locally and on
- * ubuntu-24 runners.
 
-[942577f729b058a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/942577f729b058a) JuanPabloJimenezEsclusa *2026-11-01 23:04:09*
+[1c7361f755da12a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/1c7361f755da12a) JuanPabloJimenezEsclusa *2026-11-29 12:32:37*
 
-**fix(docker): fix mongo init script path and auth env vars**
+**chore(deps): bump the maven-dependencies group with 13 updates**
+
+ * Bumps the maven-dependencies group with 13 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [org.springframework.boot:spring-boot-starter-parent](https://github.com/spring-projects/spring-boot) | &#x60;4.1.2&#x60; | &#x60;4.2.0&#x60; |
+ * | [org.springframework.cloud:spring-cloud-dependencies](https://github.com/spring-cloud/spring-cloud-release) | &#x60;2025.1.4&#x60; | &#x60;2025.1.5&#x60; |
+ * | [io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | &#x60;2.33.1&#x60; | &#x60;2.34.0&#x60; |
+ * | [org.sonarsource.scanner.maven:sonar-maven-plugin](https://github.com/SonarSource/sonar-scanner-maven) | &#x60;5.8.0.7211&#x60; | &#x60;5.9.0.7382&#x60; |
+ * | [org.springframework:spring-context-indexer](https://github.com/spring-projects/spring-framework) | &#x60;7.0.10&#x60; | &#x60;7.1.0&#x60; |
+ * | [org.springframework.boot:spring-boot-configuration-processor](https://github.com/spring-projects/spring-boot) | &#x60;4.1.2&#x60; | &#x60;4.2.0&#x60; |
+ * | [com.google.errorprone:error_prone_core](https://github.com/google/error-prone) | &#x60;2.52.0&#x60; | &#x60;2.53.0&#x60; |
+ * | [org.codehaus.mojo:versions-maven-plugin](https://github.com/mojohaus/versions) | &#x60;2.25.1&#x60; | &#x60;2.25.2&#x60; |
+ * | [io.cucumber:cucumber-core](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-java](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-junit-platform-engine](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-spring](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [org.springdoc:springdoc-openapi-starter-webflux-ui](https://github.com/springdoc/springdoc-openapi) | &#x60;3.2.0&#x60; | &#x60;3.2.1&#x60; |
+ * Updates &#x60;org.springframework.boot:spring-boot-starter-parent&#x60; from 4.1.2 to 4.2.0
+ * - [Release notes](https://github.com/spring-projects/spring-boot/releases)
+ * - [Commits](https://github.com/spring-projects/spring-boot/compare/v4.1.2...v4.2.0)
+ * Updates &#x60;org.springframework.cloud:spring-cloud-dependencies&#x60; from 2025.1.4 to 2025.1.5
+ * - [Release notes](https://github.com/spring-cloud/spring-cloud-release/releases)
+ * - [Changelog](https://github.com/spring-cloud/spring-cloud-release/blob/main/release-train-settings.xml)
+ * - [Commits](https://github.com/spring-cloud/spring-cloud-release/compare/v2025.1.4...v2025.1.5)
+ * Updates &#x60;io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom&#x60; from 2.33.1 to 2.34.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/v2.34.0/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java-instrumentation/compare/v2.33.1...v2.34.0)
+ * Updates &#x60;org.sonarsource.scanner.maven:sonar-maven-plugin&#x60; from 5.8.0.7211 to 5.9.0.7382
+ * - [Release notes](https://github.com/SonarSource/sonar-scanner-maven/releases)
+ * - [Commits](https://github.com/SonarSource/sonar-scanner-maven/compare/5.8.0.7211...5.9.0.7382)
+ * Updates &#x60;org.springframework:spring-context-indexer&#x60; from 7.0.10 to 7.1.0
+ * - [Release notes](https://github.com/spring-projects/spring-framework/releases)
+ * - [Commits](https://github.com/spring-projects/spring-framework/compare/v7.0.10...v7.1.0)
+ * Updates &#x60;org.springframework.boot:spring-boot-configuration-processor&#x60; from 4.1.2 to 4.2.0
+ * - [Release notes](https://github.com/spring-projects/spring-boot/releases)
+ * - [Commits](https://github.com/spring-projects/spring-boot/compare/v4.1.2...v4.2.0)
+ * Updates &#x60;com.google.errorprone:error_prone_core&#x60; from 2.52.0 to 2.53.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.52.0...v2.53.0)
+ * Updates &#x60;org.codehaus.mojo:versions-maven-plugin&#x60; from 2.25.1 to 2.25.2
+ * - [Release notes](https://github.com/mojohaus/versions/releases)
+ * - [Changelog](https://github.com/mojohaus/versions/blob/master/ReleaseNotes.md)
+ * - [Commits](https://github.com/mojohaus/versions/compare/2.25.1...2.25.2)
+ * Updates &#x60;io.cucumber:cucumber-core&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-java&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-junit-platform-engine&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-spring&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-java&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-junit-platform-engine&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-spring&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;org.springdoc:springdoc-openapi-starter-webflux-ui&#x60; from 3.2.0 to 3.2.1
+ * - [Release notes](https://github.com/springdoc/springdoc-openapi/releases)
+ * - [Changelog](https://github.com/springdoc/springdoc-openapi/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/springdoc/springdoc-openapi/compare/v3.2.0...v3.2.1)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: org.springframework.boot:spring-boot-starter-parent
+ * dependency-version: 4.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springframework.cloud:spring-cloud-dependencies
+ * dependency-version: 2025.1.5
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+ * dependency-version: 2.34.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.sonarsource.scanner.maven:sonar-maven-plugin
+ * dependency-version: 5.9.0.7382
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springframework:spring-context-indexer
+ * dependency-version: 7.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springframework.boot:spring-boot-configuration-processor
+ * dependency-version: 4.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.google.errorprone:error_prone_core
+ * dependency-version: 2.53.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.codehaus.mojo:versions-maven-plugin
+ * dependency-version: 2.25.2
+ * dependency-type: direct:development
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-core
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-java
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-junit-platform-engine
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-spring
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-java
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-junit-platform-engine
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.cucumber:cucumber-spring
+ * dependency-version: 8.1.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springdoc:springdoc-openapi-starter-webflux-ui
+ * dependency-version: 3.2.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+
+[6fc703d2c4b7a1c](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/6fc703d2c4b7a1c) dependabot[bot] *2026-11-29 10:39:18*
+
+**chore(deps): bump the infrastructure-dependencies group (#451)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 3 updates: couchbase/server, prom/node-exporter and axllent/mailpit.
+ * Updates &#x60;couchbase/server&#x60; from 8.0.3 to 8.0.4
+ * Updates &#x60;prom/node-exporter&#x60; from v1.12.1 to v1.13.1
+ * Updates &#x60;axllent/mailpit&#x60; from v1.33.1 to v1.34.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: couchbase/server
+ * dependency-version: 8.0.4
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: prom/node-exporter
+ * dependency-version: v1.13.1
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.34.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[7698dbb14c70497](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/7698dbb14c70497) dependabot[bot] *2026-11-24 06:08:19*
+
+**chore(deps): bump the gradle-dependencies group with 12 updates (#450)**
+
+ * Bumps the gradle-dependencies group with 12 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [com.google.errorprone:error_prone_annotations](https://github.com/google/error-prone) | &#x60;2.52.0&#x60; | &#x60;2.53.0&#x60; |
+ * | [com.google.errorprone:error_prone_core](https://github.com/google/error-prone) | &#x60;2.52.0&#x60; | &#x60;2.53.0&#x60; |
+ * | [org.springframework.boot:spring-boot-dependencies](https://github.com/spring-projects/spring-boot) | &#x60;4.1.2&#x60; | &#x60;4.2.0&#x60; |
+ * | [org.springframework.cloud:spring-cloud-dependencies](https://github.com/spring-cloud/spring-cloud-release) | &#x60;2025.1.4&#x60; | &#x60;2025.1.5&#x60; |
+ * | [io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom](https://github.com/open-telemetry/opentelemetry-java-instrumentation) | &#x60;2.33.1&#x60; | &#x60;2.34.0&#x60; |
+ * | org.springframework.boot | &#x60;4.1.2&#x60; | &#x60;4.2.0&#x60; |
+ * | [org.graalvm.buildtools.native](https://github.com/graalvm/native-build-tools) | &#x60;1.1.18&#x60; | &#x60;1.1.19&#x60; |
+ * | [org.springdoc:springdoc-openapi-starter-webflux-ui](https://github.com/springdoc/springdoc-openapi) | &#x60;3.2.0&#x60; | &#x60;3.2.1&#x60; |
+ * | [io.cucumber:cucumber-core](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-java](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-junit-platform-engine](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * | [io.cucumber:cucumber-spring](https://github.com/cucumber/cucumber-jvm) | &#x60;8.0.4&#x60; | &#x60;8.1.0&#x60; |
+ * Updates &#x60;com.google.errorprone:error_prone_annotations&#x60; from 2.52.0 to 2.53.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.52.0...v2.53.0)
+ * Updates &#x60;com.google.errorprone:error_prone_core&#x60; from 2.52.0 to 2.53.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.52.0...v2.53.0)
+ * Updates &#x60;org.springframework.boot:spring-boot-dependencies&#x60; from 4.1.2 to 4.2.0
+ * - [Release notes](https://github.com/spring-projects/spring-boot/releases)
+ * - [Commits](https://github.com/spring-projects/spring-boot/compare/v4.1.2...v4.2.0)
+ * Updates &#x60;org.springframework.cloud:spring-cloud-dependencies&#x60; from 2025.1.4 to 2025.1.5
+ * - [Release notes](https://github.com/spring-cloud/spring-cloud-release/releases)
+ * - [Changelog](https://github.com/spring-cloud/spring-cloud-release/blob/main/release-train-settings.xml)
+ * - [Commits](https://github.com/spring-cloud/spring-cloud-release/compare/v2025.1.4...v2025.1.5)
+ * Updates &#x60;io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom&#x60; from 2.33.1 to 2.34.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/v2.34.0/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java-instrumentation/compare/v2.33.1...v2.34.0)
+ * Updates &#x60;org.springframework.boot&#x60; from 4.1.2 to 4.2.0
+ * Updates &#x60;org.graalvm.buildtools.native&#x60; from 1.1.18 to 1.1.19
+ * - [Release notes](https://github.com/graalvm/native-build-tools/releases)
+ * - [Commits](https://github.com/graalvm/native-build-tools/compare/1.1.18...1.1.19)
+ * Updates &#x60;org.springdoc:springdoc-openapi-starter-webflux-ui&#x60; from 3.2.0 to 3.2.1
+ * - [Release notes](https://github.com/springdoc/springdoc-openapi/releases)
+ * - [Changelog](https://github.com/springdoc/springdoc-openapi/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/springdoc/springdoc-openapi/compare/v3.2.0...v3.2.1)
+ * Updates &#x60;io.cucumber:cucumber-core&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-java&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-junit-platform-engine&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-spring&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-java&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-junit-platform-engine&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * Updates &#x60;io.cucumber:cucumber-spring&#x60; from 8.0.4 to 8.1.0
+ * - [Release notes](https://github.com/cucumber/cucumber-jvm/releases)
+ * - [Changelog](https://github.com/cucumber/cucumber-jvm/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/cucumber/cucumber-jvm/compare/v8.0.4...v8.1.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: com.google.errorprone:error_prone_annotations
+ * dependency-version: 2.53.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.google.errorprone:error_prone_core
+ * dependency-version: 2.53.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springframework.boot:spring-boot-dependencies
+ * dependency-version: 4.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springframework.cloud:spring-cloud-dependencies
+ * dependency-version: 2025.1.5
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+ * dependency-version: 2.34.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springframework.boot
+ * dependency-version: 4.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.graalvm.buildtools.native
+ * dependency-version: 1.1.19
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springdoc:springdoc-openapi-starter-webflux-ui
+ * dependency-version: 3.2.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-core
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-java
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-junit-platform-engine
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-spring
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-java
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-junit-platform-engine
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.cucumber:cucumber-spring
+ * dependency-version: 8.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[4ad225ee3c83116](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/4ad225ee3c83116) dependabot[bot] *2026-11-24 03:16:32*
+
+**chore(config): sync documented versions from the build (#448)**
+
+ * The Readmes and AGENTS.md had drifted from pom.xml: the service docs still
+ * claimed Spring Boot 4.0.x, the root badges listed Cucumber 7.34, Pitest 1.22
+ * and ArchUnit 1.4, and AGENTS.md still said Gradle 9.5.0. Nothing caught it,
+ * because the hook config was named .pre-commit-config.yml, a name pre-commit
+ * never reads, so none of its hooks had ever run.
+ * - scripts/sync-readme-versions.sh derives the documented Java, Spring Boot,
+ * Spring Cloud, JUnit, Cucumber, Pitest, ChaosMonkey, ArchUnit, Testcontainers,
+ * Maven and Gradle versions from pom.xml, rewriting only the number after each
+ * doc anchor. It fails rather than blank the docs if a value cannot be read.
+ * - .pre-commit-config.yaml registers it as a local hook alongside the existing
+ * ones, and is renamed from .yml so the rest finally work too.
+ * - .github/workflows/pre-commit.yml runs the hooks on develop pull requests, so
+ * they are a gate and not a local courtesy. Hook environments are cached on the
+ * config hash; the job skips Dependabot, which cannot repair what the fixer
+ * hooks rewrite.
+ * - .editorconfig now requires a final newline, applied to the 13 tracked text
+ * files that were missing it.
+ * - Turning the hooks on surfaced 38 files with trailing whitespace or no final
+ * newline; that cleanup needed --markdown-linebreak-ext&#x3D;md so markdown hard
+ * breaks survive, and a check-yaml exclude for the CloudFormation templates,
+ * whose !Ref/!Sub tags PyYAML cannot parse.
+ * Maven and Gradle have no wrapper in this repo, so their versions come from the
+ * &lt;requireMavenVersion&gt; enforcer range and a script literal respectively.
+
+[de48d57febc642a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/de48d57febc642a) Juan Pablo Jimenez Esclusa *2026-11-22 23:15:09*
+
+**chore(deps): update hashicorp/aws requirement (#447)**
+
+ * Updates the requirements on [hashicorp/aws](https://github.com/hashicorp/terraform-provider-aws) to permit the latest version.
+ * Updates &#x60;hashicorp/aws&#x60; to 6.73.0
+ * - [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)
+ * - [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.72.0...v6.73.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: hashicorp/aws
+ * dependency-version: 6.73.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[f15bfd597685cb9](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/f15bfd597685cb9) dependabot[bot] *2026-11-17 09:07:08*
+
+**chore(deps): bump the infrastructure-dependencies group (#446)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 4 updates: mongo, prom/alertmanager, grafana/grafana and axllent/mailpit.
+ * Updates &#x60;mongo&#x60; from 9.0.4-resolute to 9.0.8-resolute
+ * Updates &#x60;prom/alertmanager&#x60; from v0.34.2 to v0.35.0
+ * Updates &#x60;grafana/grafana&#x60; from 13.3.0 to 13.3.1
+ * Updates &#x60;axllent/mailpit&#x60; from v1.33.0 to v1.33.1
+ * ---
+ * updated-dependencies:
+ * - dependency-name: mongo
+ * dependency-version: 9.0.8-resolute
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: prom/alertmanager
+ * dependency-version: v0.35.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: grafana/grafana
+ * dependency-version: 13.3.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.33.1
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[0707d093adf56af](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/0707d093adf56af) dependabot[bot] *2026-11-17 06:07:55*
+
+**chore(deps): bump the gradle-dependencies group with 7 updates (#445)**
+
+ * Bumps the gradle-dependencies group with 7 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [com.couchbase.client:java-client](https://github.com/couchbase/couchbase-jvm-clients) | &#x60;3.13.0&#x60; | &#x60;3.13.1&#x60; |
+ * | org.sonarqube | &#x60;7.5.0.8588&#x60; | &#x60;7.6.0.18749&#x60; |
+ * | org.apache.commons:commons-lang3 | &#x60;3.21.0&#x60; | &#x60;3.22.0&#x60; |
+ * | [com.graphql-java:graphql-java](https://github.com/graphql-java/graphql-java) | &#x60;26.1&#x60; | &#x60;26.2&#x60; |
+ * | [org.bouncycastle:bcpkix-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86.2&#x60; | &#x60;1.87&#x60; |
+ * | [org.bouncycastle:bcprov-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86.2&#x60; | &#x60;1.87&#x60; |
+ * | [org.bouncycastle:bctls-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86.2&#x60; | &#x60;1.87&#x60; |
+ * Updates &#x60;com.couchbase.client:java-client&#x60; from 3.13.0 to 3.13.1
+ * - [Commits](https://github.com/couchbase/couchbase-jvm-clients/compare/3.13.0...3.13.1)
+ * Updates &#x60;org.sonarqube&#x60; from 7.5.0.8588 to 7.6.0.18749
+ * Updates &#x60;org.apache.commons:commons-lang3&#x60; from 3.21.0 to 3.22.0
+ * Updates &#x60;com.graphql-java:graphql-java&#x60; from 26.1 to 26.2
+ * - [Release notes](https://github.com/graphql-java/graphql-java/releases)
+ * - [Commits](https://github.com/graphql-java/graphql-java/compare/v26.1...v26.2)
+ * Updates &#x60;org.bouncycastle:bcpkix-jdk18on&#x60; from 1.86.2 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * Updates &#x60;org.bouncycastle:bcprov-jdk18on&#x60; from 1.86.2 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * Updates &#x60;org.bouncycastle:bctls-jdk18on&#x60; from 1.86.2 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: com.couchbase.client:java-client
+ * dependency-version: 3.13.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.sonarqube
+ * dependency-version: 7.6.0.18749
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.apache.commons:commons-lang3
+ * dependency-version: 3.22.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.graphql-java:graphql-java
+ * dependency-version: &#x27;26.2&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.bouncycastle:bcpkix-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.bouncycastle:bcprov-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.bouncycastle:bctls-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[fbf588906eb55ce](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/fbf588906eb55ce) dependabot[bot] *2026-11-17 03:15:46*
+
+**chore(deps): bump the maven-dependencies group with 7 updates (#444)**
+
+ * Bumps the maven-dependencies group with 7 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [com.couchbase.client:java-client](https://github.com/couchbase/couchbase-jvm-clients) | &#x60;3.13.0&#x60; | &#x60;3.13.1&#x60; |
+ * | org.apache.commons:commons-lang3 | &#x60;3.21.0&#x60; | &#x60;3.22.0&#x60; |
+ * | [org.codehaus.mojo:versions-maven-plugin](https://github.com/mojohaus/versions) | &#x60;2.24.0&#x60; | &#x60;2.25.1&#x60; |
+ * | [org.bouncycastle:bcpkix-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86&#x60; | &#x60;1.87&#x60; |
+ * | [org.bouncycastle:bcprov-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86&#x60; | &#x60;1.87&#x60; |
+ * | [org.bouncycastle:bctls-jdk18on](https://github.com/bcgit/bc-java) | &#x60;1.86.2&#x60; | &#x60;1.87&#x60; |
+ * | [com.graphql-java:graphql-java](https://github.com/graphql-java/graphql-java) | &#x60;26.1&#x60; | &#x60;26.2&#x60; |
+ * Updates &#x60;com.couchbase.client:java-client&#x60; from 3.13.0 to 3.13.1
+ * - [Commits](https://github.com/couchbase/couchbase-jvm-clients/compare/3.13.0...3.13.1)
+ * Updates &#x60;org.apache.commons:commons-lang3&#x60; from 3.21.0 to 3.22.0
+ * Updates &#x60;org.codehaus.mojo:versions-maven-plugin&#x60; from 2.24.0 to 2.25.1
+ * - [Release notes](https://github.com/mojohaus/versions/releases)
+ * - [Changelog](https://github.com/mojohaus/versions/blob/master/ReleaseNotes.md)
+ * - [Commits](https://github.com/mojohaus/versions/compare/2.24.0...2.25.1)
+ * Updates &#x60;org.bouncycastle:bcpkix-jdk18on&#x60; from 1.86 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * Updates &#x60;org.bouncycastle:bcprov-jdk18on&#x60; from 1.86 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * Updates &#x60;org.bouncycastle:bctls-jdk18on&#x60; from 1.86.2 to 1.87
+ * - [Changelog](https://github.com/bcgit/bc-java/blob/main/docs/releasenotes.md)
+ * - [Commits](https://github.com/bcgit/bc-java/commits)
+ * Updates &#x60;com.graphql-java:graphql-java&#x60; from 26.1 to 26.2
+ * - [Release notes](https://github.com/graphql-java/graphql-java/releases)
+ * - [Commits](https://github.com/graphql-java/graphql-java/compare/v26.1...v26.2)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: com.couchbase.client:java-client
+ * dependency-version: 3.13.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.apache.commons:commons-lang3
+ * dependency-version: 3.22.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.codehaus.mojo:versions-maven-plugin
+ * dependency-version: 2.25.1
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.bouncycastle:bcpkix-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.bouncycastle:bcprov-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.bouncycastle:bctls-jdk18on
+ * dependency-version: &#x27;1.87&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.graphql-java:graphql-java
+ * dependency-version: &#x27;26.2&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[f08999e150ec76b](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/f08999e150ec76b) dependabot[bot] *2026-11-17 00:18:00*
+
+**chore(deps): bump the maven-dependencies group with 3 updates (#442)**
+
+ * Bumps the maven-dependencies group with 3 updates: [de.codecentric:spring-boot-admin-dependencies](https://github.com/codecentric/spring-boot-admin), [io.opentelemetry:opentelemetry-bom](https://github.com/open-telemetry/opentelemetry-java) and [org.codehaus.mojo:versions-maven-plugin](https://github.com/mojohaus/versions).
+ * Updates &#x60;de.codecentric:spring-boot-admin-dependencies&#x60; from 4.1.4 to 4.1.5
+ * - [Release notes](https://github.com/codecentric/spring-boot-admin/releases)
+ * - [Commits](https://github.com/codecentric/spring-boot-admin/compare/4.1.4...4.1.5)
+ * Updates &#x60;io.opentelemetry:opentelemetry-bom&#x60; from 1.67.0 to 1.68.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java/compare/v1.67.0...v1.68.0)
+ * Updates &#x60;org.codehaus.mojo:versions-maven-plugin&#x60; from 2.23.0 to 2.24.0
+ * - [Release notes](https://github.com/mojohaus/versions/releases)
+ * - [Changelog](https://github.com/mojohaus/versions/blob/master/ReleaseNotes.md)
+ * - [Commits](https://github.com/mojohaus/versions/compare/2.23.0...2.24.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: de.codecentric:spring-boot-admin-dependencies
+ * dependency-version: 4.1.5
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.opentelemetry:opentelemetry-bom
+ * dependency-version: 1.68.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.codehaus.mojo:versions-maven-plugin
+ * dependency-version: 2.24.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[2b5770c6582686e](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/2b5770c6582686e) dependabot[bot] *2026-11-16 22:45:59*
+
+**chore(deps): bump the gradle-dependencies group with 3 updates (#443)**
+
+ * Bumps the gradle-dependencies group with 3 updates: [de.codecentric:spring-boot-admin-dependencies](https://github.com/codecentric/spring-boot-admin), [io.opentelemetry:opentelemetry-bom](https://github.com/open-telemetry/opentelemetry-java) and org.springdoc.openapi-gradle-plugin.
+ * Updates &#x60;de.codecentric:spring-boot-admin-dependencies&#x60; from 4.1.4 to 4.1.5
+ * - [Release notes](https://github.com/codecentric/spring-boot-admin/releases)
+ * - [Commits](https://github.com/codecentric/spring-boot-admin/compare/4.1.4...4.1.5)
+ * Updates &#x60;io.opentelemetry:opentelemetry-bom&#x60; from 1.67.0 to 1.68.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java/compare/v1.67.0...v1.68.0)
+ * Updates &#x60;org.springdoc.openapi-gradle-plugin&#x60; from 2.0.0 to 2.1.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: de.codecentric:spring-boot-admin-dependencies
+ * dependency-version: 4.1.5
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.opentelemetry:opentelemetry-bom
+ * dependency-version: 1.68.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springdoc.openapi-gradle-plugin
+ * dependency-version: 2.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[f17785fb2777d68](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/f17785fb2777d68) dependabot[bot] *2026-11-10 03:15:50*
+
+**chore(ci): scope tokens to jobs and consolidate dependabot slots (#441)**
+
+ * Every workflow declared its permissions at the top, so the whole run carried
+ * the token scopes even where no step used them. Move them onto the job that
+ * needs them: same values, narrower blast radius, no behaviour change.
+ * code-analysis-pmd.yml already had the same block on its job, so the
+ * workflow-level copy was dead weight.
+ * Dependabot now uses four slots three hours apart instead of six: docker and
+ * docker-compose share 06:00, terraform shares 09:00 with the github-actions
+ * cron. Two ecosystems per slot still avoids the same-minute burst that
+ * cancelled the required checks.
+
+[2aea8ec313b4c43](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/2aea8ec313b4c43) Juan Pablo Jimenez Esclusa *2026-11-09 02:40:49*
+
+**chore(deps): bump the gradle-dependencies group with 7 updates (#439)**
+
+ * Bumps the gradle-dependencies group with 7 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [com.google.errorprone:error_prone_annotations](https://github.com/google/error-prone) | &#x60;2.51.0&#x60; | &#x60;2.52.0&#x60; |
+ * | [com.google.errorprone:error_prone_core](https://github.com/google/error-prone) | &#x60;2.51.0&#x60; | &#x60;2.52.0&#x60; |
+ * | org.openapi.generator | &#x60;7.26.0&#x60; | &#x60;7.27.0&#x60; |
+ * | org.springdoc.openapi-gradle-plugin | &#x60;1.9.0&#x60; | &#x60;2.0.0&#x60; |
+ * | com.github.ben-manes.versions | &#x60;0.66.0&#x60; | &#x60;0.67.0&#x60; |
+ * | [org.instancio:instancio-junit](https://github.com/instancio/instancio) | &#x60;6.1.0&#x60; | &#x60;6.2.1&#x60; |
+ * | com.google.protobuf | &#x60;0.10.0&#x60; | &#x60;0.10.1&#x60; |
+ * Updates &#x60;com.google.errorprone:error_prone_annotations&#x60; from 2.51.0 to 2.52.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.51.0...v2.52.0)
+ * Updates &#x60;com.google.errorprone:error_prone_core&#x60; from 2.51.0 to 2.52.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.51.0...v2.52.0)
+ * Updates &#x60;org.openapi.generator&#x60; from 7.26.0 to 7.27.0
+ * Updates &#x60;org.springdoc.openapi-gradle-plugin&#x60; from 1.9.0 to 2.0.0
+ * Updates &#x60;com.github.ben-manes.versions&#x60; from 0.66.0 to 0.67.0
+ * Updates &#x60;org.instancio:instancio-junit&#x60; from 6.1.0 to 6.2.1
+ * - [Release notes](https://github.com/instancio/instancio/releases)
+ * - [Commits](https://github.com/instancio/instancio/compare/instancio-parent-6.1.0...instancio-parent-6.2.1)
+ * Updates &#x60;com.google.protobuf&#x60; from 0.10.0 to 0.10.1
+ * ---
+ * updated-dependencies:
+ * - dependency-name: com.google.errorprone:error_prone_annotations
+ * dependency-version: 2.52.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.google.errorprone:error_prone_core
+ * dependency-version: 2.52.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.openapi.generator
+ * dependency-version: 7.27.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springdoc.openapi-gradle-plugin
+ * dependency-version: 2.0.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-major
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.github.ben-manes.versions
+ * dependency-version: 0.67.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.instancio:instancio-junit
+ * dependency-version: 6.2.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.google.protobuf
+ * dependency-version: 0.10.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[e8357adc70cabf1](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/e8357adc70cabf1) dependabot[bot] *2026-11-09 00:27:55*
+
+**chore(deps): bump the maven-dependencies group with 6 updates (#440)**
+
+ * Bumps the maven-dependencies group with 6 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [se.bjurr.gitchangelog:git-changelog-maven-plugin](https://github.com/tomasbjerre/git-changelog-maven-plugin) | &#x60;2.5.4&#x60; | &#x60;2.5.6&#x60; |
+ * | org.openapitools:openapi-generator-maven-plugin | &#x60;7.26.0&#x60; | &#x60;7.27.0&#x60; |
+ * | [org.pitest:pitest-maven](https://github.com/hcoles/pitest) | &#x60;1.30.1&#x60; | &#x60;1.30.2&#x60; |
+ * | [com.google.errorprone:error_prone_core](https://github.com/google/error-prone) | &#x60;2.51.0&#x60; | &#x60;2.52.0&#x60; |
+ * | [org.instancio:instancio-junit](https://github.com/instancio/instancio) | &#x60;6.1.0&#x60; | &#x60;6.2.1&#x60; |
+ * | [org.springdoc:springdoc-openapi-maven-plugin](https://github.com/springdoc/springdoc-openapi-maven-plugin) | &#x60;1.5&#x60; | &#x60;1.6&#x60; |
+ * Updates &#x60;se.bjurr.gitchangelog:git-changelog-maven-plugin&#x60; from 2.5.4 to 2.5.6
+ * - [Release notes](https://github.com/tomasbjerre/git-changelog-maven-plugin/releases)
+ * - [Changelog](https://github.com/tomasbjerre/git-changelog-maven-plugin/blob/master/CHANGELOG.md)
+ * - [Commits](https://github.com/tomasbjerre/git-changelog-maven-plugin/compare/2.5.4...2.5.6)
+ * Updates &#x60;org.openapitools:openapi-generator-maven-plugin&#x60; from 7.26.0 to 7.27.0
+ * Updates &#x60;org.pitest:pitest-maven&#x60; from 1.30.1 to 1.30.2
+ * - [Release notes](https://github.com/hcoles/pitest/releases)
+ * - [Commits](https://github.com/hcoles/pitest/compare/1.30.1...1.30.2)
+ * Updates &#x60;com.google.errorprone:error_prone_core&#x60; from 2.51.0 to 2.52.0
+ * - [Release notes](https://github.com/google/error-prone/releases)
+ * - [Commits](https://github.com/google/error-prone/compare/v2.51.0...v2.52.0)
+ * Updates &#x60;org.instancio:instancio-junit&#x60; from 6.1.0 to 6.2.1
+ * - [Release notes](https://github.com/instancio/instancio/releases)
+ * - [Commits](https://github.com/instancio/instancio/compare/instancio-parent-6.1.0...instancio-parent-6.2.1)
+ * Updates &#x60;org.springdoc:springdoc-openapi-maven-plugin&#x60; from 1.5 to 1.6
+ * - [Release notes](https://github.com/springdoc/springdoc-openapi-maven-plugin/releases)
+ * - [Commits](https://github.com/springdoc/springdoc-openapi-maven-plugin/compare/v1.5...v1.6)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: se.bjurr.gitchangelog:git-changelog-maven-plugin
+ * dependency-version: 2.5.6
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.openapitools:openapi-generator-maven-plugin
+ * dependency-version: 7.27.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.pitest:pitest-maven
+ * dependency-version: 1.30.2
+ * dependency-type: direct:development
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.google.errorprone:error_prone_core
+ * dependency-version: 2.52.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.instancio:instancio-junit
+ * dependency-version: 6.2.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springdoc:springdoc-openapi-maven-plugin
+ * dependency-version: &#x27;1.6&#x27;
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[e8a567845ba90be](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/e8a567845ba90be) dependabot[bot] *2026-11-09 00:24:04*
+
+**chore(deps): bump prom/prometheus (#438)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 1 update: prom/prometheus.
+ * Updates &#x60;prom/prometheus&#x60; from v3.15.1 to v3.16.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: prom/prometheus
+ * dependency-version: v3.16.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[c1667b46bd56dd4](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/c1667b46bd56dd4) dependabot[bot] *2026-11-09 00:10:41*
+
+**chore(deps): update hashicorp/aws requirement (#437)**
+
+ * Updates the requirements on [hashicorp/aws](https://github.com/hashicorp/terraform-provider-aws) to permit the latest version.
+ * Updates &#x60;hashicorp/aws&#x60; to 6.72.0
+ * - [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)
+ * - [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.71.0...v6.72.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: hashicorp/aws
+ * dependency-version: 6.72.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[61a03cb8c10f134](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/61a03cb8c10f134) dependabot[bot] *2026-11-09 00:10:15*
+
+**fix(ci): scope workflow concurrency per ref and stagger dependabot runs (#436)**
+
+ * fix(ci): scope workflow concurrency per ref and stagger dependabot runs
+ * Every workflow used one repo-wide concurrency group with cancel-in-progress
+ * false. GitHub keeps only one running and one pending run per group and
+ * cancels the rest, so a dependabot burst that opens five PRs in the same
+ * minute cancelled most of them before they started. The required checks then
+ * never reported and the PRs sat BLOCKED with everything else green.
+ * Scope each group to the workflow and ref so every PR gets its own lane, and
+ * only cancel in progress for pull requests: a cancelled artifact publish on
+ * develop would leave a partial release.
+ * Weekly dependabot schedules now run 3h apart (00, 03, 06, 12, 15 UTC, around
+ * the existing 09:00 cron for github-actions) so the burst does not happen in
+ * the first place.
+ * fix(ci): address review on concurrency lanes
+ * Revert github-pages.yml: it has no pull_request trigger (the grep matched the
+ * job-level github.event.pull_request.draft guards), and a workflow_dispatch on
+ * another branch would otherwise deploy the Pages site in parallel with a
+ * develop push. Keep the site-wide &#x60;pages&#x60; group.
+ * Key dependabot-automerge on the PR number: under pull_request_target,
+ * github.ref is the base branch, so every dependabot PR shared one group and
+ * the third pending run was still dropped, leaving some PRs unapproved and
+ * without auto-merge.
+ * Leave the SonarCloud analysis untouched: pom.xml pins sonar.branch.name to
+ * develop, so parallel PR analyses share one target. Recorded as a shortcut
+ * next to the concurrency block rather than re-serialising a required check.
+ * chore(ci): skip pmd and docker-publish on non-java changes
+ * Both are non-required checks, so filtering their trigger is safe. Filtering a
+ * required workflow would leave its check Pending forever and block the merge,
+ * so the five required workflows stay unfiltered.
+ * Covers the PRs that only touch the orchestrator, performance tests, openspec
+ * or markdown.
+ * chore(ci): gate java suites on changed paths and dedupe comments
+ * Five required checks ran in full on PRs that only touched the orchestrator,
+ * the performance tests or markdown. Filtering their trigger with paths-ignore
+ * is not an option: a workflow skipped by path filtering leaves its check
+ * Pending and blocks the merge forever. A job skipped by a condition reports
+ * success instead, so the skip has to happen inside the workflow.
+ * detect-java-changes.yml reports skip&#x3D;true only when the diff is non-empty and
+ * every changed path is a known non-Java one. Any uncertainty leaves the output
+ * empty, and the callers compare against &#x27;true&#x27;, so an unreadable diff means
+ * &quot;run the tests&quot; rather than &quot;skip the gate&quot;.
+ * The three summary steps posted a new comment on every push: #436 had two full
+ * sets of mutation, behaviour and SonarQube reports. Each now carries a hidden
+ * marker, updates the bot comment that holds it, and only creates one when there
+ * is none.
+ * test(infrastructure): wait for grpc completion instead of racing it
+ * shouldHandleEmptyResultsWhenSortingProducts verified onCompleted without a
+ * timeout, while the adapter subscribes on boundedElastic. The verify could run
+ * before the worker thread delivered the completion and failed with &quot;zero
+ * interactions with this mock&quot;, which is what turned SonarQube red on PR #436.
+ * The sibling tests in this class already use a timeout. Waiting for completion
+ * first also makes the following never().onNext() assertion mean something.
+
+[7892b3a38713715](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/7892b3a38713715) Juan Pablo Jimenez Esclusa *2026-11-09 00:09:02*
+
+**chore(deps): bump docker/login-action (#435)**
+
+ * Bumps the github-actions-dependencies group with 1 update: [docker/login-action](https://github.com/docker/login-action).
+ * Updates &#x60;docker/login-action&#x60; from 4.7.0 to 4.8.0
+ * - [Release notes](https://github.com/docker/login-action/releases)
+ * - [Commits](https://github.com/docker/login-action/compare/81c6f93d4bc991e510b342a00b419b3bb4efc5c6...8aa5831fb8d48d8f76594c7ddde61ae58019f550)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: docker/login-action
+ * dependency-version: 4.8.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: github-actions-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[ab06be0bc7d3e32](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/ab06be0bc7d3e32) dependabot[bot] *2026-11-08 19:27:39*
+
+**chore(deps): bump the gradle-dependencies group with 4 updates (#433)**
+
+ * Bumps the gradle-dependencies group with 4 updates: [io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom](https://github.com/open-telemetry/opentelemetry-java-instrumentation), [org.graalvm.buildtools.native](https://github.com/graalvm/native-build-tools), io.freefair.lombok and [com.redis:testcontainers-redis](https://github.com/redis-field-engineering/testcontainers-redis).
+ * Updates &#x60;io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom&#x60; from 2.33.0 to 2.33.1
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/v2.33.1/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java-instrumentation/compare/v2.33.0...v2.33.1)
+ * Updates &#x60;org.graalvm.buildtools.native&#x60; from 1.1.17 to 1.1.18
+ * - [Release notes](https://github.com/graalvm/native-build-tools/releases)
+ * - [Commits](https://github.com/graalvm/native-build-tools/compare/1.1.17...1.1.18)
+ * Updates &#x60;io.freefair.lombok&#x60; from 9.8.2 to 9.8.3
+ * Updates &#x60;com.redis:testcontainers-redis&#x60; from 3.0.0 to 3.0.1
+ * - [Release notes](https://github.com/redis-field-engineering/testcontainers-redis/releases)
+ * - [Commits](https://github.com/redis-field-engineering/testcontainers-redis/compare/v3.0.0...v3.0.1)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+ * dependency-version: 2.33.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.graalvm.buildtools.native
+ * dependency-version: 1.1.18
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.freefair.lombok
+ * dependency-version: 9.8.3
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.redis:testcontainers-redis
+ * dependency-version: 3.0.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[8fec330c10c4d5b](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/8fec330c10c4d5b) dependabot[bot] *2026-11-08 19:21:12*
+
+**chore(deps): bump the infrastructure-dependencies group (#432)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 4 updates: redis, prom/alertmanager, grafana/grafana and axllent/mailpit.
+ * Updates &#x60;redis&#x60; from 8.10.2-alpine to 8.10.3-alpine
+ * Updates &#x60;prom/alertmanager&#x60; from v0.34.1 to v0.34.2
+ * Updates &#x60;grafana/grafana&#x60; from 13.2.4 to 13.3.0
+ * Updates &#x60;axllent/mailpit&#x60; from v1.32.0 to v1.33.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: redis
+ * dependency-version: 8.10.3-alpine
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: prom/alertmanager
+ * dependency-version: v0.34.2
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: grafana/grafana
+ * dependency-version: 13.3.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.33.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[90e54b65371ee8d](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/90e54b65371ee8d) dependabot[bot] *2026-11-08 17:34:03*
+
+**chore(deps): update hashicorp/aws requirement (#431)**
+
+ * Updates the requirements on [hashicorp/aws](https://github.com/hashicorp/terraform-provider-aws) to permit the latest version.
+ * Updates &#x60;hashicorp/aws&#x60; to 6.71.0
+ * - [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)
+ * - [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.70.0...v6.71.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: hashicorp/aws
+ * dependency-version: 6.71.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[141201dfa472269](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/141201dfa472269) dependabot[bot] *2026-11-08 17:01:13*
+
+**chore(deps): bump fluent/fluentd (#430)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose/monitoring/fluentd with 1 update: fluent/fluentd.
+ * Updates &#x60;fluent/fluentd&#x60; from v1.19-debian to v1.20-debian
+ * ---
+ * updated-dependencies:
+ * - dependency-name: fluent/fluentd
+ * dependency-version: v1.20-debian
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[5f68101a3a88ded](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/5f68101a3a88ded) dependabot[bot] *2026-11-08 09:18:39*
+
+**chore(deps): bump the maven-dependencies group with 4 updates (#434)**
+
+ * Bumps the maven-dependencies group with 4 updates: [io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom](https://github.com/open-telemetry/opentelemetry-java-instrumentation), [org.jacoco:jacoco-maven-plugin](https://github.com/jacoco/jacoco), [com.puppycrawl.tools:checkstyle](https://github.com/checkstyle/checkstyle) and [com.redis:testcontainers-redis](https://github.com/redis-field-engineering/testcontainers-redis).
+ * Updates &#x60;io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom&#x60; from 2.33.0 to 2.33.1
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/v2.33.1/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java-instrumentation/compare/v2.33.0...v2.33.1)
+ * Updates &#x60;org.jacoco:jacoco-maven-plugin&#x60; from 0.8.15 to 0.8.16
+ * - [Release notes](https://github.com/jacoco/jacoco/releases)
+ * - [Commits](https://github.com/jacoco/jacoco/compare/v0.8.15...v0.8.16)
+ * Updates &#x60;com.puppycrawl.tools:checkstyle&#x60; from 14.3.0 to 14.4.0
+ * - [Release notes](https://github.com/checkstyle/checkstyle/releases)
+ * - [Commits](https://github.com/checkstyle/checkstyle/compare/checkstyle-14.3.0...checkstyle-14.4.0)
+ * Updates &#x60;com.redis:testcontainers-redis&#x60; from 3.0.0 to 3.0.1
+ * - [Release notes](https://github.com/redis-field-engineering/testcontainers-redis/releases)
+ * - [Commits](https://github.com/redis-field-engineering/testcontainers-redis/compare/v3.0.0...v3.0.1)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+ * dependency-version: 2.33.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.jacoco:jacoco-maven-plugin
+ * dependency-version: 0.8.16
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.puppycrawl.tools:checkstyle
+ * dependency-version: 14.4.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.redis:testcontainers-redis
+ * dependency-version: 3.0.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[97f3417da87552e](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/97f3417da87552e) dependabot[bot] *2026-11-03 15:12:48*
+
+**chore(deps): bump gradle/actions/setup-gradle (#428)**
+
+ * Bumps the github-actions-dependencies group with 1 update: [gradle/actions/setup-gradle](https://github.com/gradle/actions).
+ * Updates &#x60;gradle/actions/setup-gradle&#x60; from 6.4.0 to 6.4.1
+ * - [Release notes](https://github.com/gradle/actions/releases)
+ * - [Commits](https://github.com/gradle/actions/compare/3f5f9adaf7d9fecd50b5935e54106014257a94e6...8da46b539cd8fe6ab27ca75128919a18d757604c)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: gradle/actions/setup-gradle
+ * dependency-version: 6.4.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: github-actions-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[558dbba383423ec](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/558dbba383423ec) dependabot[bot] *2026-11-02 01:22:24*
+
+**chore(deps): bump the maven-dependencies group with 3 updates (#427)**
+
+ * Bumps the maven-dependencies group with 3 updates: [org.apache.maven.plugins:maven-surefire-plugin](https://github.com/apache/maven-surefire), [org.apache.maven.plugins:maven-failsafe-plugin](https://github.com/apache/maven-surefire) and [org.springdoc:springdoc-openapi-starter-webflux-ui](https://github.com/springdoc/springdoc-openapi).
+ * Updates &#x60;org.apache.maven.plugins:maven-surefire-plugin&#x60; from 3.6.0 to 3.6.1
+ * - [Release notes](https://github.com/apache/maven-surefire/releases)
+ * - [Commits](https://github.com/apache/maven-surefire/compare/surefire-3.6.0...surefire-3.6.1)
+ * Updates &#x60;org.apache.maven.plugins:maven-failsafe-plugin&#x60; from 3.6.0 to 3.6.1
+ * - [Release notes](https://github.com/apache/maven-surefire/releases)
+ * - [Commits](https://github.com/apache/maven-surefire/compare/surefire-3.6.0...surefire-3.6.1)
+ * Updates &#x60;org.springdoc:springdoc-openapi-starter-webflux-ui&#x60; from 3.1.1 to 3.2.0
+ * - [Release notes](https://github.com/springdoc/springdoc-openapi/releases)
+ * - [Changelog](https://github.com/springdoc/springdoc-openapi/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/springdoc/springdoc-openapi/compare/v3.1.1...v3.2.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: org.apache.maven.plugins:maven-surefire-plugin
+ * dependency-version: 3.6.1
+ * dependency-type: direct:development
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.apache.maven.plugins:maven-failsafe-plugin
+ * dependency-version: 3.6.1
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.springdoc:springdoc-openapi-starter-webflux-ui
+ * dependency-version: 3.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[26f5efbf92aa3fe](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/26f5efbf92aa3fe) dependabot[bot] *2026-11-02 01:09:54*
+
+**chore(deps): bump the gradle-dependencies group with 4 updates (#426)**
+
+ * Bumps the gradle-dependencies group with 4 updates: [io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom](https://github.com/open-telemetry/opentelemetry-java-instrumentation), org.springframework.boot, [org.graalvm.buildtools.native](https://github.com/graalvm/native-build-tools) and [org.springdoc:springdoc-openapi-starter-webflux-ui](https://github.com/springdoc/springdoc-openapi).
+ * Updates &#x60;io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom&#x60; from 2.32.0 to 2.33.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/v2.33.0/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java-instrumentation/compare/v2.32.0...v2.33.0)
+ * Updates &#x60;org.springframework.boot&#x60; from 4.1.1 to 4.1.2
+ * Updates &#x60;org.graalvm.buildtools.native&#x60; from 1.1.16 to 1.1.17
+ * - [Release notes](https://github.com/graalvm/native-build-tools/releases)
+ * - [Commits](https://github.com/graalvm/native-build-tools/compare/1.1.16...1.1.17)
+ * Updates &#x60;org.springdoc:springdoc-openapi-starter-webflux-ui&#x60; from 3.1.1 to 3.2.0
+ * - [Release notes](https://github.com/springdoc/springdoc-openapi/releases)
+ * - [Changelog](https://github.com/springdoc/springdoc-openapi/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/springdoc/springdoc-openapi/compare/v3.1.1...v3.2.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+ * dependency-version: 2.33.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springframework.boot
+ * dependency-version: 4.1.2
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.graalvm.buildtools.native
+ * dependency-version: 1.1.17
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.springdoc:springdoc-openapi-starter-webflux-ui
+ * dependency-version: 3.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[5b893b89a75851a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/5b893b89a75851a) dependabot[bot] *2026-11-02 01:00:29*
+
+**chore(deps): bump axllent/mailpit (#425)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 1 update: axllent/mailpit.
+ * Updates &#x60;axllent/mailpit&#x60; from v1.31.6 to v1.32.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.32.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[3a73f51e3f46e95](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/3a73f51e3f46e95) dependabot[bot] *2026-11-02 00:49:13*
+
+**fix(docker): fix mongo init script path and auth env vars (#429)**
 
  * The mongo entrypoint sources the init .sh files instead of executing them,
  * so $0 pointed at /usr/local/bin/docker-entrypoint.sh and the script could
@@ -25,7 +1187,7 @@ Changelog of camila-services.
  * the image actually reads. Without them no root user was created and mongod
  * ran without authentication.
 
-[3d1e65b60a2282c](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/3d1e65b60a2282c) JuanPabloJimenezEsclusa *2026-11-01 21:59:04*
+[082020ed0319545](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/082020ed0319545) Juan Pablo Jimenez Esclusa *2026-11-02 00:26:43*
 
 **chore(deps): bump docker/login-action (#424)**
 

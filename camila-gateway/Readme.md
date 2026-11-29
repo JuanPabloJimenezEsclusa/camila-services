@@ -15,8 +15,8 @@ This project implements an API gateway for services, including support for patte
 * Maven ~= [3.9.x](https://maven.apache.org/download.cgi)
 * Gradle ~= [9.8.x](https://gradle.org/releases)
 * Spring ~= [7.x](https://spring.io/projects/spring-framework#learn)
-* Spring-boot ~= [4.1.x](https://spring.io/projects/spring-boot#learn)
-* Spring-cloud ~= [2025.1.x](https://spring.io/projects/spring-cloud#learn)
+* Spring-boot ~= [4.2.x](https://spring.io/projects/spring-boot#learn)
+* Spring-cloud ~= [2026.0.x](https://spring.io/projects/spring-cloud#learn)
 * Native Image compilation
   * GraalVM ~= [25.x](https://www.graalvm.org/release-notes/JDK_25/)
   * GCC >= (linux, x86_64, 11.4.0)
