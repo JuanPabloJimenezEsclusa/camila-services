@@ -211,7 +211,7 @@ subprojects {
     springBootVersion = '4.2.0'
     springFrameworkVersion = '6.2.11'
     springCloudVersion = '2026.0.0'
-    springBootAdminVersion = '4.1.5'
+    springBootAdminVersion = '4.1.6'
 
     // Observability
     opentelemetryVersion = '1.68.0'
