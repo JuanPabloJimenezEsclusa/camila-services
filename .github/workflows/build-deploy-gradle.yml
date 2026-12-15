@@ -35,7 +35,7 @@ jobs:
           distribution: 'semeru'
       - name: Setup Gradle
         # git ls-remote --tags https://github.com/gradle/actions.git
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
         with:
           gradle-version: '9.8.0'
       - name: Run unit tests
@@ -94,7 +94,7 @@ jobs:
           distribution: 'semeru'
           cache: 'gradle'
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
         with:
           gradle-version: '9.8.0'
       - name: Build application
@@ -127,7 +127,7 @@ jobs:
           distribution: 'semeru'
           cache: 'gradle'
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb
         with:
           gradle-version: '9.8.0'
       - name: Publish to GitHub Packages
