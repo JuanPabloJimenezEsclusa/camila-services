@@ -144,7 +144,7 @@ mvn clean test -P pitest
 ```bash
 mvn clean test \
   -Dtest=com.camila.api.behaviour.ProductBehaviourRunner \
-  --file camila-product-api/camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot/pom.xml
+  --file camila-product-api/camila-product-api-bootstrap/pom.xml
 ```
 
 > Report: [cucumber-reports](./../../target/cucumber-reports/Cucumber.html)

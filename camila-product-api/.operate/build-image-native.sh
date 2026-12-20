@@ -17,7 +17,7 @@ mvn clean spring-boot:build-image \
   -Pnative \
   -Dmaven.test.skip=true \
   -Dspring-boot.aot.jvmArguments="--add-opens=java.base/java.lang=ALL-UNNAMED" \
-  -f ./camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot/pom.xml | tee result-build-image-native.log
+  -f ./camila-product-api-bootstrap/pom.xml | tee result-build-image-native.log
 
 if [[ ${PIPESTATUS[0]} -ne 0 ]]; then
   echo "ERROR: Native image container build failed. See 'result-build-image-native.log' for details."

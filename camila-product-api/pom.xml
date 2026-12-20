@@ -20,6 +20,7 @@
     <module>camila-product-api-domain</module>
     <module>camila-product-api-application</module>
     <module>camila-product-api-infrastructure</module>
+    <module>camila-product-api-bootstrap</module>
   </modules>
 
   <build>

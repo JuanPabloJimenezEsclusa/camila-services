@@ -6,13 +6,12 @@
 
   <parent>
     <groupId>com.camila.api</groupId>
-    <artifactId>camila-product-api-infrastructure</artifactId>
+    <artifactId>camila-product-api</artifactId>
     <version>1.0.0</version>
-    <relativePath>../../pom.xml</relativePath>
   </parent>
 
-  <artifactId>camila-product-api-infrastructure-boot</artifactId>
-  <name>camila-product-api-infrastructure-boot</name>
+  <artifactId>camila-product-api-bootstrap</artifactId>
+  <name>camila-product-api-bootstrap</name>
   <description>Camila Product API - Spring Boot Application</description>
 
   <dependencies>

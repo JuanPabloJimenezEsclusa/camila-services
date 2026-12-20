@@ -36,10 +36,10 @@
       <artifactId>camila-product-api-application</artifactId>
       <version>1.0.0</version>
     </dependency>
-    <!-- Infrastructure modules for coverage -->
+    <!-- Bootstrap + infrastructure modules for coverage -->
     <dependency>
       <groupId>com.camila.api</groupId>
-      <artifactId>camila-product-api-infrastructure-boot</artifactId>
+      <artifactId>camila-product-api-bootstrap</artifactId>
       <version>1.0.0</version>
     </dependency>
     <dependency>

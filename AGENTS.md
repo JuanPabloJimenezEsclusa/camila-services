@@ -8,6 +8,7 @@ Camila Services — microservices platform for product classification and rankin
 - **Paradigm**: Reactive (Project Reactor — `Mono`/`Flux`)
 - **Language**: Java 25+, Spring Boot 4.2.x
 - **Build**: Maven 3.9.x (primary), Gradle 9.8.x (experimental)
+- **Nature**: single-reactor monorepo kept as a technical laboratory, not production software (root `Readme.md` → Disclaimer)
 
 ### Services
 
@@ -51,7 +52,7 @@ mvn versions:display-dependency-updates             # Outdated dependencies
 mvn rewrite:runNoFork -Popen-rewrite                # Automated refactoring
 
 # Run / Docker
-mvn spring-boot:run -pl camila-product-api          # Single service locally
+mvn spring-boot:run -pl :camila-product-api-bootstrap  # Single service locally
 mvn spring-boot:build-image                         # Docker image (Buildpacks)
 ```
 
@@ -85,9 +86,10 @@ gradle aggregateJacoco           # Code coverage
 
 - **Domain** (`camila-product-api-domain/`): Business logic, models, port interfaces. No framework/database imports.
 - **Application** (`camila-product-api-application/`): Use cases, orchestration.
-- **Infrastructure**:
-  - Driving adapters: `infrastructure/driving/` (REST, GraphQL, gRPC, WebSocket, RSocket)
-  - Driven adapters: `infrastructure/driven/` (MongoDB, Couchbase, Cache)
+- **Infrastructure** (`camila-product-api-infrastructure/`): input/output adapters only.
+  - Driving adapters: `driving/` (REST, GraphQL, gRPC, WebSocket, RSocket, security)
+  - Driven adapters: `driven/` (MongoDB, Couchbase, Cache)
+- **Bootstrap** (`camila-product-api-bootstrap/`): Spring Boot entry point, runtime config, end-to-end/architecture/BDD tests. It depends on the other three modules and is the runnable composition root, not an adapter — that is why it sits beside `domain`, `application` and `infrastructure`, never inside `infrastructure/driving/` or `infrastructure/driven/`.
 
 ### Mandatory Principles
 

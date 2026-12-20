@@ -21,6 +21,8 @@ Microservice example. Implements a product API with the following features:
 - Architecture: [Hexagonal](https://alistair.cockburn.us/hexagonal-architecture/)
 - Communication: [Rest](https://en.wikipedia.org/wiki/REST), [Graphql](https://graphql.org/), [Websocket](https://en.wikipedia.org/wiki/WebSocket), [RSocket](https://rsocket.io/), [GRPC](https://grpc.io/docs/what-is-grpc/core-concepts/)
 
+Four Maven modules: `camila-product-api-domain` (business rules and ports), `camila-product-api-application` (use cases), `camila-product-api-infrastructure` (input/output adapters) and `camila-product-api-bootstrap` (Spring Boot composition root and end-to-end test suite).
+
 ## ⚙️ Dependencies
 
 ---
@@ -35,7 +37,7 @@ Microservice example. Implements a product API with the following features:
 * Spring ~= [7.x](https://spring.io/projects/spring-framework#learn)
 * Spring-boot ~= [4.2.x](https://spring.io/projects/spring-boot#learn)
 * Spring-cloud ~= [2026.0.x](https://spring.io/projects/spring-cloud#learn)
-* MongoDB ~= [8.x](https://www.mongodb.com/docs/manual/release-notes/)
+* MongoDB ~= [9.x](https://www.mongodb.com/docs/manual/release-notes/)
 * Couchbase ~= [8.x](https://docs.couchbase.com/server/current/release-notes/relnotes.html)
 * Redis ~= [8.x](https://redis.io/open-source/)
 * Native Image compilation
@@ -86,11 +88,11 @@ Hexagonal Architecture with Domain Driven Design (DDD)
 
 ```txt
 📦camila-product-api
+ ┣ 📂camila-product-api-bootstrap
  ┣ 📂camila-product-api-domain
  ┣ 📂camila-product-api-application
  ┗ 📂camila-product-api-infrastructure
    ┣ 📂driving (input adapters)
-   ┃ ┣ 📂camila-product-api-infrastructure-boot
    ┃ ┣ 📂camila-product-api-infrastructure-security
    ┃ ┣ 📂camila-product-api-infrastructure-rest
    ┃ ┣ 📂camila-product-api-infrastructure-graphql
@@ -207,7 +209,7 @@ export RSOCKET_SERVER_URL="ws://localhost:7000/product-dev/api/rsocket"
 
 ---
 
-[Tests - Readme](src/test/Readme.md)
+[Tests - Readme](camila-product-api-bootstrap/src/test/Readme.md)
 
 ## 🛠️ Operations
 

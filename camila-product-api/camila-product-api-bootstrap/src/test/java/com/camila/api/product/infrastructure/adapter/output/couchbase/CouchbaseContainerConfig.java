@@ -41,7 +41,7 @@ public abstract class CouchbaseContainerConfig {
     .requireNonNull(CouchbaseContainerConfig.class.getClassLoader().getResource("scripts/couchbase/products.json"))
     .getPath();
 
-  private static final BucketDefinition BUCKET_DEFINITION = new BucketDefinition(BUCKET_NAME);
+  private static final BucketDefinition BUCKET_DEFINITION = new BucketDefinition(BUCKET_NAME).withPrimaryIndex(false);
 
   private static final DockerImageName COUCHBASE_IMAGE = DockerImageName.parse("couchbase/server:8.0.3");
 
