@@ -5,18 +5,502 @@ Changelog of camila-services.
 ## Unreleased
 ### No issue
 
-**refactor(architecture): move boot module to camila-product-api-bootstrap**
+**chore(deps): bump the maven-dependencies group across 1 directory with 18 updates**
 
+ * Bumps the maven-dependencies group with 18 updates in the / directory:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [de.codecentric:spring-boot-admin-dependencies](https://github.com/codecentric/spring-boot-admin) | &#x60;4.1.5&#x60; | &#x60;4.2.0&#x60; |
+ * | [io.opentelemetry:opentelemetry-bom](https://github.com/open-telemetry/opentelemetry-java) | &#x60;1.68.0&#x60; | &#x60;1.69.0&#x60; |
+ * | [com.couchbase.client:java-client](https://github.com/couchbase/couchbase-jvm-clients) | &#x60;3.13.1&#x60; | &#x60;3.13.2&#x60; |
+ * | [io.github.git-commit-id:git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) | &#x60;10.0.1&#x60; | &#x60;10.1.0&#x60; |
+ * | [se.bjurr.gitchangelog:git-changelog-maven-plugin](https://github.com/tomasbjerre/git-changelog-maven-plugin) | &#x60;2.5.6&#x60; | &#x60;2.5.7&#x60; |
+ * | org.openapitools:openapi-generator-maven-plugin | &#x60;7.27.0&#x60; | &#x60;7.28.0&#x60; |
+ * | [org.apache.maven.plugins:maven-surefire-plugin](https://github.com/apache/maven-surefire) | &#x60;3.6.1&#x60; | &#x60;3.7.0&#x60; |
+ * | [org.apache.maven.plugins:maven-failsafe-plugin](https://github.com/apache/maven-surefire) | &#x60;3.6.1&#x60; | &#x60;3.7.0&#x60; |
+ * | [com.puppycrawl.tools:checkstyle](https://github.com/checkstyle/checkstyle) | &#x60;14.4.0&#x60; | &#x60;14.5.0&#x60; |
+ * | [org.codehaus.mojo:versions-maven-plugin](https://github.com/mojohaus/versions) | &#x60;2.25.2&#x60; | &#x60;2.26.0&#x60; |
+ * | [org.instancio:instancio-junit](https://github.com/instancio/instancio) | &#x60;6.2.1&#x60; | &#x60;6.2.2&#x60; |
+ * | [org.awaitility:awaitility](https://github.com/awaitility/awaitility) | &#x60;4.3.0&#x60; | &#x60;4.4.0&#x60; |
+ * | [com.google.cloud.tools:jib-maven-plugin](https://github.com/GoogleContainerTools/jib) | &#x60;3.5.2&#x60; | &#x60;3.5.4&#x60; |
+ * | [com.graphql-java:graphql-java-extended-scalars](https://github.com/graphql-java/graphql-java-extended-scalars) | &#x60;24.0&#x60; | &#x60;24.1&#x60; |
+ * | [com.google.protobuf:protobuf-java](https://github.com/protocolbuffers/protobuf) | &#x60;4.36.2&#x60; | &#x60;4.37.0&#x60; |
+ * | [io.grpc:grpc-netty](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-protobuf](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-stub](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-protobuf](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-stub](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * Updates &#x60;de.codecentric:spring-boot-admin-dependencies&#x60; from 4.1.5 to 4.2.0
+ * - [Release notes](https://github.com/codecentric/spring-boot-admin/releases)
+ * - [Commits](https://github.com/codecentric/spring-boot-admin/compare/4.1.5...4.2.0)
+ * Updates &#x60;io.opentelemetry:opentelemetry-bom&#x60; from 1.68.0 to 1.69.0
+ * - [Release notes](https://github.com/open-telemetry/opentelemetry-java/releases)
+ * - [Changelog](https://github.com/open-telemetry/opentelemetry-java/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/open-telemetry/opentelemetry-java/compare/v1.68.0...v1.69.0)
+ * Updates &#x60;com.couchbase.client:java-client&#x60; from 3.13.1 to 3.13.2
+ * - [Commits](https://github.com/couchbase/couchbase-jvm-clients/compare/3.13.1...3.13.2)
+ * Updates &#x60;io.github.git-commit-id:git-commit-id-maven-plugin&#x60; from 10.0.1 to 10.1.0
+ * - [Release notes](https://github.com/git-commit-id/git-commit-id-maven-plugin/releases)
+ * - [Commits](https://github.com/git-commit-id/git-commit-id-maven-plugin/compare/v10.0.1...v10.1.0)
+ * Updates &#x60;se.bjurr.gitchangelog:git-changelog-maven-plugin&#x60; from 2.5.6 to 2.5.7
+ * - [Release notes](https://github.com/tomasbjerre/git-changelog-maven-plugin/releases)
+ * - [Changelog](https://github.com/tomasbjerre/git-changelog-maven-plugin/blob/master/CHANGELOG.md)
+ * - [Commits](https://github.com/tomasbjerre/git-changelog-maven-plugin/compare/2.5.6...2.5.7)
+ * Updates &#x60;org.openapitools:openapi-generator-maven-plugin&#x60; from 7.27.0 to 7.28.0
+ * Updates &#x60;org.apache.maven.plugins:maven-surefire-plugin&#x60; from 3.6.1 to 3.7.0
+ * - [Release notes](https://github.com/apache/maven-surefire/releases)
+ * - [Commits](https://github.com/apache/maven-surefire/compare/surefire-3.6.1...surefire-3.7.0)
+ * Updates &#x60;org.apache.maven.plugins:maven-failsafe-plugin&#x60; from 3.6.1 to 3.7.0
+ * - [Release notes](https://github.com/apache/maven-surefire/releases)
+ * - [Commits](https://github.com/apache/maven-surefire/compare/surefire-3.6.1...surefire-3.7.0)
+ * Updates &#x60;com.puppycrawl.tools:checkstyle&#x60; from 14.4.0 to 14.5.0
+ * - [Release notes](https://github.com/checkstyle/checkstyle/releases)
+ * - [Commits](https://github.com/checkstyle/checkstyle/compare/checkstyle-14.4.0...checkstyle-14.5.0)
+ * Updates &#x60;org.codehaus.mojo:versions-maven-plugin&#x60; from 2.25.2 to 2.26.0
+ * - [Release notes](https://github.com/mojohaus/versions/releases)
+ * - [Changelog](https://github.com/mojohaus/versions/blob/master/ReleaseNotes.md)
+ * - [Commits](https://github.com/mojohaus/versions/compare/2.25.2...2.26.0)
+ * Updates &#x60;org.instancio:instancio-junit&#x60; from 6.2.1 to 6.2.2
+ * - [Release notes](https://github.com/instancio/instancio/releases)
+ * - [Commits](https://github.com/instancio/instancio/compare/instancio-parent-6.2.1...instancio-parent-6.2.2)
+ * Updates &#x60;org.awaitility:awaitility&#x60; from 4.3.0 to 4.4.0
+ * - [Changelog](https://github.com/awaitility/awaitility/blob/master/changelog.txt)
+ * - [Commits](https://github.com/awaitility/awaitility/compare/awaitility-4.3.0...awaitility-4.4.0)
+ * Updates &#x60;com.google.cloud.tools:jib-maven-plugin&#x60; from 3.5.2 to 3.5.4
+ * - [Release notes](https://github.com/GoogleContainerTools/jib/releases)
+ * - [Commits](https://github.com/GoogleContainerTools/jib/commits)
+ * Updates &#x60;com.graphql-java:graphql-java-extended-scalars&#x60; from 24.0 to 24.1
+ * - [Release notes](https://github.com/graphql-java/graphql-java-extended-scalars/releases)
+ * - [Commits](https://github.com/graphql-java/graphql-java-extended-scalars/compare/v24.0...v24.1)
+ * Updates &#x60;com.google.protobuf:protobuf-java&#x60; from 4.36.2 to 4.37.0
+ * - [Release notes](https://github.com/protocolbuffers/protobuf/releases)
+ * - [Commits](https://github.com/protocolbuffers/protobuf/commits)
+ * Updates &#x60;io.grpc:grpc-netty&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-protobuf&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-stub&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-protobuf&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-stub&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: de.codecentric:spring-boot-admin-dependencies
+ * dependency-version: 4.2.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.opentelemetry:opentelemetry-bom
+ * dependency-version: 1.69.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.couchbase.client:java-client
+ * dependency-version: 3.13.2
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.github.git-commit-id:git-commit-id-maven-plugin
+ * dependency-version: 10.1.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: se.bjurr.gitchangelog:git-changelog-maven-plugin
+ * dependency-version: 2.5.7
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.openapitools:openapi-generator-maven-plugin
+ * dependency-version: 7.28.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.apache.maven.plugins:maven-surefire-plugin
+ * dependency-version: 3.7.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.apache.maven.plugins:maven-failsafe-plugin
+ * dependency-version: 3.7.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.puppycrawl.tools:checkstyle
+ * dependency-version: 14.5.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.codehaus.mojo:versions-maven-plugin
+ * dependency-version: 2.26.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.instancio:instancio-junit
+ * dependency-version: 6.2.2
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: org.awaitility:awaitility
+ * dependency-version: 4.4.0
+ * dependency-type: direct:development
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.google.cloud.tools:jib-maven-plugin
+ * dependency-version: 3.5.4
+ * dependency-type: direct:development
+ * update-type: version-update:semver-patch
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.graphql-java:graphql-java-extended-scalars
+ * dependency-version: &#x27;24.1&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: com.google.protobuf:protobuf-java
+ * dependency-version: 4.37.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.grpc:grpc-netty
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.grpc:grpc-protobuf
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.grpc:grpc-stub
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.grpc:grpc-protobuf
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * - dependency-name: io.grpc:grpc-stub
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: maven-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+
+[7eefff81f17ccde](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/7eefff81f17ccde) dependabot[bot] *2026-12-20 13:13:28*
+
+**Feature/continuous improvement (#463)**
+
+ * fix(deps): removes zipkin dead dep
+ * refactor(architecture): move boot module to camila-product-api-bootstrap
  * - boot is the Spring Boot composition root, now beside domain, application and infrastructure
  * - update poms, gradle sourceSets, CI, scripts, coverage module and docs
  * - rewrite domain storytelling as mermaid reflecting the sort-by-metrics use case
 
-[e9180550fdfa2cb](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/e9180550fdfa2cb) JuanPabloJimenezEsclusa *2026-12-20 11:00:45*
+[a34d71718fec7f9](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/a34d71718fec7f9) Juan Pablo Jimenez Esclusa *2026-12-20 12:10:36*
 
-**fix(deps): removes zipkin dead dep**
+**chore(deps): bump gradle/actions/setup-gradle (#462)**
 
+ * Bumps the github-actions-dependencies group with 1 update: [gradle/actions/setup-gradle](https://github.com/gradle/actions).
+ * Updates &#x60;gradle/actions/setup-gradle&#x60; from 6.4.1 to 6.5.0
+ * - [Release notes](https://github.com/gradle/actions/releases)
+ * - [Commits](https://github.com/gradle/actions/compare/8da46b539cd8fe6ab27ca75128919a18d757604c...e8fca55a592a1b6a1217db26eec54c8faaf5aceb)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: gradle/actions/setup-gradle
+ * dependency-version: 6.5.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: github-actions-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
 
-[aed928f72e7b3f2](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/aed928f72e7b3f2) JuanPabloJimenezEsclusa *2026-11-29 15:47:34*
+[ab6f0ceee21dd0b](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/ab6f0ceee21dd0b) dependabot[bot] *2026-12-15 09:14:41*
+
+**chore(deps): bump the infrastructure-dependencies group (#461)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 5 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | mongo | &#x60;9.0.8-resolute&#x60; | &#x60;9.0.9-resolute&#x60; |
+ * | redis | &#x60;8.12.0-alpine&#x60; | &#x60;8.12.2-alpine&#x60; |
+ * | prom/prometheus | &#x60;v3.16.0&#x60; | &#x60;v3.17.0&#x60; |
+ * | grafana/grafana | &#x60;13.3.2&#x60; | &#x60;13.4.0&#x60; |
+ * | axllent/mailpit | &#x60;v1.34.1&#x60; | &#x60;v1.35.0&#x60; |
+ * Updates &#x60;mongo&#x60; from 9.0.8-resolute to 9.0.9-resolute
+ * Updates &#x60;redis&#x60; from 8.12.0-alpine to 8.12.2-alpine
+ * Updates &#x60;prom/prometheus&#x60; from v3.16.0 to v3.17.0
+ * Updates &#x60;grafana/grafana&#x60; from 13.3.2 to 13.4.0
+ * Updates &#x60;axllent/mailpit&#x60; from v1.34.1 to v1.35.0
+ * ---
+ * updated-dependencies:
+ * - dependency-name: mongo
+ * dependency-version: 9.0.9-resolute
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: redis
+ * dependency-version: 8.12.2-alpine
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: prom/prometheus
+ * dependency-version: v3.17.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: grafana/grafana
+ * dependency-version: 13.4.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.35.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[35cdb1aede1fda4](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/35cdb1aede1fda4) dependabot[bot] *2026-12-15 06:06:37*
+
+**chore(deps): update hashicorp/aws requirement (#455)**
+
+ * Updates the requirements on [hashicorp/aws](https://github.com/hashicorp/terraform-provider-aws) to permit the latest version.
+ * Updates &#x60;hashicorp/aws&#x60; to 6.75.0
+ * - [Release notes](https://github.com/hashicorp/terraform-provider-aws/releases)
+ * - [Changelog](https://github.com/hashicorp/terraform-provider-aws/blob/main/CHANGELOG.md)
+ * - [Commits](https://github.com/hashicorp/terraform-provider-aws/compare/v6.73.0...v6.75.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: hashicorp/aws
+ * dependency-version: 6.74.0
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[cad679a9ad6a261](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/cad679a9ad6a261) dependabot[bot] *2026-12-08 09:05:57*
+
+**chore(deps): bump axllent/mailpit (#458)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 1 update: axllent/mailpit.
+ * Updates &#x60;axllent/mailpit&#x60; from v1.34.0 to v1.34.1
+ * ---
+ * updated-dependencies:
+ * - dependency-name: axllent/mailpit
+ * dependency-version: v1.34.1
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[95a6aae7b9fa524](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/95a6aae7b9fa524) dependabot[bot] *2026-12-08 06:06:31*
+
+**chore(deps): bump the gradle-dependencies group with 2 updates (#457)**
+
+ * Bumps the gradle-dependencies group with 2 updates: [de.codecentric:spring-boot-admin-dependencies](https://github.com/codecentric/spring-boot-admin) and com.google.cloud.tools.jib.
+ * Updates &#x60;de.codecentric:spring-boot-admin-dependencies&#x60; from 4.1.5 to 4.1.6
+ * - [Release notes](https://github.com/codecentric/spring-boot-admin/releases)
+ * - [Commits](https://github.com/codecentric/spring-boot-admin/compare/4.1.5...4.1.6)
+ * Updates &#x60;com.google.cloud.tools.jib&#x60; from 3.5.4 to 3.5.5
+ * ---
+ * updated-dependencies:
+ * - dependency-name: de.codecentric:spring-boot-admin-dependencies
+ * dependency-version: 4.1.6
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.google.cloud.tools.jib
+ * dependency-version: 3.5.5
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[f1e98249bd3675a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/f1e98249bd3675a) dependabot[bot] *2026-12-08 03:14:01*
+
+**chore(deps): bump the infrastructure-dependencies group (#454)**
+
+ * Bumps the infrastructure-dependencies group in /camila-orchestrator/dev/compose with 5 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | redis | &#x60;8.10.3-alpine&#x60; | &#x60;8.12.0-alpine&#x60; |
+ * | prom/alertmanager | &#x60;v0.35.0&#x60; | &#x60;v0.35.1&#x60; |
+ * | grafana/grafana | &#x60;13.3.1&#x60; | &#x60;13.3.2&#x60; |
+ * | elasticsearch | &#x60;9.5.5&#x60; | &#x60;9.5.7&#x60; |
+ * | kibana | &#x60;9.5.5&#x60; | &#x60;9.5.7&#x60; |
+ * Updates &#x60;redis&#x60; from 8.10.3-alpine to 8.12.0-alpine
+ * Updates &#x60;prom/alertmanager&#x60; from v0.35.0 to v0.35.1
+ * Updates &#x60;grafana/grafana&#x60; from 13.3.1 to 13.3.2
+ * Updates &#x60;elasticsearch&#x60; from 9.5.5 to 9.5.7
+ * Updates &#x60;kibana&#x60; from 9.5.5 to 9.5.7
+ * ---
+ * updated-dependencies:
+ * - dependency-name: redis
+ * dependency-version: 8.12.0-alpine
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: prom/alertmanager
+ * dependency-version: v0.35.1
+ * dependency-type: direct:production
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: grafana/grafana
+ * dependency-version: 13.3.2
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: elasticsearch
+ * dependency-version: 9.5.7
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * - dependency-name: kibana
+ * dependency-version: 9.5.7
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: infrastructure-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[b12a127591b4638](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/b12a127591b4638) dependabot[bot] *2026-12-01 06:17:13*
+
+**chore(deps): bump the gradle-dependencies group with 10 updates (#453)**
+
+ * Bumps the gradle-dependencies group with 10 updates:
+ * | Package | From | To |
+ * | --- | --- | --- |
+ * | [org.graalvm.buildtools.native](https://github.com/graalvm/native-build-tools) | &#x60;1.1.19&#x60; | &#x60;1.1.20&#x60; |
+ * | com.github.spotbugs | &#x60;6.5.13&#x60; | &#x60;6.5.15&#x60; |
+ * | org.openapi.generator | &#x60;7.27.0&#x60; | &#x60;7.28.0&#x60; |
+ * | [org.instancio:instancio-junit](https://github.com/instancio/instancio) | &#x60;6.2.1&#x60; | &#x60;6.2.2&#x60; |
+ * | [com.graphql-java:graphql-java-extended-scalars](https://github.com/graphql-java/graphql-java-extended-scalars) | &#x60;24.0&#x60; | &#x60;24.1&#x60; |
+ * | [io.grpc:grpc-netty](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-protobuf](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:grpc-stub](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [io.grpc:protoc-gen-grpc-java](https://github.com/grpc/grpc-java) | &#x60;1.85.1&#x60; | &#x60;1.86.0&#x60; |
+ * | [org.awaitility:awaitility](https://github.com/awaitility/awaitility) | &#x60;4.3.0&#x60; | &#x60;4.4.0&#x60; |
+ * Updates &#x60;org.graalvm.buildtools.native&#x60; from 1.1.19 to 1.1.20
+ * - [Release notes](https://github.com/graalvm/native-build-tools/releases)
+ * - [Commits](https://github.com/graalvm/native-build-tools/compare/1.1.19...1.1.20)
+ * Updates &#x60;com.github.spotbugs&#x60; from 6.5.13 to 6.5.15
+ * Updates &#x60;org.openapi.generator&#x60; from 7.27.0 to 7.28.0
+ * Updates &#x60;org.instancio:instancio-junit&#x60; from 6.2.1 to 6.2.2
+ * - [Release notes](https://github.com/instancio/instancio/releases)
+ * - [Commits](https://github.com/instancio/instancio/compare/instancio-parent-6.2.1...instancio-parent-6.2.2)
+ * Updates &#x60;com.graphql-java:graphql-java-extended-scalars&#x60; from 24.0 to 24.1
+ * - [Release notes](https://github.com/graphql-java/graphql-java-extended-scalars/releases)
+ * - [Commits](https://github.com/graphql-java/graphql-java-extended-scalars/compare/v24.0...v24.1)
+ * Updates &#x60;io.grpc:grpc-netty&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-protobuf&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-stub&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:protoc-gen-grpc-java&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-protobuf&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;io.grpc:grpc-stub&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * Updates &#x60;org.awaitility:awaitility&#x60; from 4.3.0 to 4.4.0
+ * - [Changelog](https://github.com/awaitility/awaitility/blob/master/changelog.txt)
+ * - [Commits](https://github.com/awaitility/awaitility/compare/awaitility-4.3.0...awaitility-4.4.0)
+ * Updates &#x60;io.grpc:protoc-gen-grpc-java&#x60; from 1.85.1 to 1.86.0
+ * - [Release notes](https://github.com/grpc/grpc-java/releases)
+ * - [Commits](https://github.com/grpc/grpc-java/compare/v1.85.1...v1.86.0)
+ * ---
+ * updated-dependencies:
+ * - dependency-name: org.graalvm.buildtools.native
+ * dependency-version: 1.1.20
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.github.spotbugs
+ * dependency-version: 6.5.15
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.openapi.generator
+ * dependency-version: 7.28.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.instancio:instancio-junit
+ * dependency-version: 6.2.2
+ * dependency-type: direct:production
+ * update-type: version-update:semver-patch
+ * dependency-group: gradle-dependencies
+ * - dependency-name: com.graphql-java:graphql-java-extended-scalars
+ * dependency-version: &#x27;24.1&#x27;
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:grpc-netty
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:grpc-protobuf
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:grpc-stub
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:protoc-gen-grpc-java
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:grpc-protobuf
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:grpc-stub
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: org.awaitility:awaitility
+ * dependency-version: 4.4.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * - dependency-name: io.grpc:protoc-gen-grpc-java
+ * dependency-version: 1.86.0
+ * dependency-type: direct:production
+ * update-type: version-update:semver-minor
+ * dependency-group: gradle-dependencies
+ * ...
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+
+[2d976fa8d4b644c](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/2d976fa8d4b644c) dependabot[bot] *2026-12-01 03:19:04*
 
 **chore(deps): bump the maven-dependencies group with 13 updates (#449)**
 
