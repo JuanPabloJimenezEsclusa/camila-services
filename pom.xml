@@ -442,6 +442,7 @@
                       <exclude>org.yaml:snakeyaml</exclude>
                       <exclude>org.snakeyaml:snakeyaml-engine</exclude>
                       <exclude>com.google.guava:guava</exclude>
+                      <exclude>com.google.code.gson:gson</exclude>
                     </excludes>
                   </requireUpperBoundDeps>
                   <requireMavenVersion>
