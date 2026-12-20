@@ -28,7 +28,7 @@ cat << 'EOF'
    📋 Generates: XML ready to copy to pom.xml
 ──────────────────────────────────────────────────────────────────
 4️⃣  RUN NATIVE IMAGE
-   ./target/camila-product-api-infrastructure-boot
+   ./target/camila-product-api-bootstrap
 
    🚀 Startup in ~0.05 seconds (vs ~3 seconds on JVM)
    💾 Memory: ~1/4 of JVM usage

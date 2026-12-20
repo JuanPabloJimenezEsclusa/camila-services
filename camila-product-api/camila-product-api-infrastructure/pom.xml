@@ -17,7 +17,6 @@
 
   <modules>
     <!-- Input Adapters (Driving) -->
-    <module>driving/camila-product-api-infrastructure-boot</module>
     <module>driving/camila-product-api-infrastructure-rest</module>
     <module>driving/camila-product-api-infrastructure-graphql</module>
     <module>driving/camila-product-api-infrastructure-grpc</module>

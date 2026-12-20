@@ -261,7 +261,7 @@ sourceSets {
     }
     java {
       srcDir "$buildDir/generated/openapi/src/main/java"
-      srcDir "driving/camila-product-api-infrastructure-boot/src/main/java"
+      srcDir "../camila-product-api-bootstrap/src/main/java"
       srcDir "driving/camila-product-api-infrastructure-graphql/src/main/java"
       srcDir "driving/camila-product-api-infrastructure-grpc/src/main/java"
       srcDir "driving/camila-product-api-infrastructure-rest/src/main/java"
@@ -273,7 +273,7 @@ sourceSets {
       srcDir "driven/camila-product-api-infrastructure-mongo/src/main/java"
     }
     resources {
-      srcDir "driving/camila-product-api-infrastructure-boot/src/main/resources"
+      srcDir "../camila-product-api-bootstrap/src/main/resources"
       srcDir "driving/camila-product-api-infrastructure-graphql/src/main/resources"
       srcDir "driving/camila-product-api-infrastructure-grpc/src/main/resources"
       srcDir "driving/camila-product-api-infrastructure-rest/src/main/resources"

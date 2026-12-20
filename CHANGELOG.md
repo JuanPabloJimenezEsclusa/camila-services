@@ -5,13 +5,22 @@ Changelog of camila-services.
 ## Unreleased
 ### No issue
 
-**chore(deps): update require upper bound deps**
+**refactor(architecture): move boot module to camila-product-api-bootstrap**
+
+ * - boot is the Spring Boot composition root, now beside domain, application and infrastructure
+ * - update poms, gradle sourceSets, CI, scripts, coverage module and docs
+ * - rewrite domain storytelling as mermaid reflecting the sort-by-metrics use case
+
+[e9180550fdfa2cb](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/e9180550fdfa2cb) JuanPabloJimenezEsclusa *2026-12-20 11:00:45*
+
+**fix(deps): removes zipkin dead dep**
 
 
-[1c7361f755da12a](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/1c7361f755da12a) JuanPabloJimenezEsclusa *2026-11-29 12:32:37*
+[aed928f72e7b3f2](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/aed928f72e7b3f2) JuanPabloJimenezEsclusa *2026-11-29 15:47:34*
 
-**chore(deps): bump the maven-dependencies group with 13 updates**
+**chore(deps): bump the maven-dependencies group with 13 updates (#449)**
 
+ * chore(deps): bump the maven-dependencies group with 13 updates
  * Bumps the maven-dependencies group with 13 updates:
  * | Package | From | To |
  * | --- | --- | --- |
@@ -171,8 +180,13 @@ Changelog of camila-services.
  * dependency-group: maven-dependencies
  * ...
  * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * chore(deps): update require upper bound deps
+ * ---------
+ * Signed-off-by: dependabot[bot] &lt;support@github.com&gt;
+ * Co-authored-by: dependabot[bot] &lt;49699333+dependabot[bot]@users.noreply.github.com&gt;
+ * Co-authored-by: JuanPabloJimenezEsclusa &lt;juan.pablo.jimenez.esclusa@gmail.com&gt;
 
-[6fc703d2c4b7a1c](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/6fc703d2c4b7a1c) dependabot[bot] *2026-11-29 10:39:18*
+[80ce04c82dcdf04](https://github.com/JuanPabloJimenezEsclusa/camila-services/commit/80ce04c82dcdf04) dependabot[bot] *2026-11-29 13:31:20*
 
 **chore(deps): bump the infrastructure-dependencies group (#451)**
 

@@ -60,7 +60,7 @@ jobs:
         run: |
           mvn ${{ env.MAVEN_CLI_OPTS }} test \
             -Dtest=com.camila.api.behaviour.ProductBehaviourRunner \
-            -f ./camila-product-api/camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot/pom.xml
+            -f ./camila-product-api/camila-product-api-bootstrap/pom.xml
       - name: Upload Cucumber Reports
         if: always()
         uses: actions/upload-artifact@v7
@@ -68,7 +68,7 @@ jobs:
           name: cucumber-reports
           path: |
             camila-product-api/**/target/cucumber-reports/
-            camila-product-api/camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot/target/surefire-reports/
+            camila-product-api/camila-product-api-bootstrap/target/surefire-reports/
           retention-days: 30
           if-no-files-found: warn
       - name: Generate Behaviour Test Summary

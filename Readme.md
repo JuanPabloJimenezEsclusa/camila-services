@@ -50,11 +50,11 @@
 
 ---
 
-The **Camila Services** project is a comprehensive solution that implements a product classification and ranking system for camila.shopping. Using a weighted algorithm that considers metrics like units sold and stock ratio, it optimizes product presentation to enhance customer search experience.
+**Camila Services** is a single Maven reactor (monorepo) holding three Spring Boot microservices — [camila-product-api](/camila-product-api), [camila-gateway](/camila-gateway) and [camila-admin](/camila-admin) — together with the deployment and load-test assets around them ([camila-orchestrator](/camila-orchestrator), [camila-performance](/camila-performance)) and the shared coverage report ([camila-coverage-jacoco](/camila-coverage-jacoco)).
 
-Built with modern technologies, follows best practices for testing and deployment. The project emphasizes code quality through comprehensive testing strategies and automated refactoring to minimize technical debt.
+`camila-product-api` is the core of the system: a product classification and ranking API whose weighted algorithm orders a catalog by metrics such as units sold and stock ratio.
 
-This solution addresses the challenge of effectively organizing diverse product catalogs while providing an improved shopping experience through smarter product presentation.
+This repository is a technical laboratory, not production software. Build tooling, the reactive paradigm, the hexagonal architecture and the quality gates are all chosen to be explored and compared — see [Disclaimer](#-disclaimer) for the scope of that experiment.
 
 ## ⚠️ Disclaimer
 
@@ -81,9 +81,9 @@ Custom metadata experiments test reproducibility and advanced automation in mode
 **🔍 Extensive Quality Gates:**  
 Multiple analysis tools integration evaluates effectiveness and practical limits of automated quality enforcement.
 
-</details>
-
 > **💡 Note:** These decisions provide transparency for future maintainers understanding the project's experimental nature.
+
+</details>
 
 ## 🏛️ Domain Storytelling
 
@@ -94,7 +94,25 @@ Multiple analysis tools integration evaluates effectiveness and practical limits
 
 At **camila.shopping**, the need to improve the organization and presentation of products has been recognized. To address this challenge, the development of a classification algorithm that optimizes the user experience when searching for such products has been proposed.
 
-![domain-storytelling](.docs/architecture/camila-shopping-domain-v1.dst.svg "Diagram WDS")
+```mermaid
+flowchart LR
+    shopper["👤 Shopper"]
+    api["🛒 Camila Product API"]
+    store[("🗄️ Product store<br/>MongoDB or Couchbase")]
+
+    shopper -- "1. GET /products?salesUnits=0.7&stock=0.1&profitMargin=0.1&daysInStock=0.1&page=0&size=50" --> api
+    api -- "2. validate params & parse criteria" --> criteria["ProductSortCriteria<br/>metric weights + page + size"]
+    criteria -- "3. resolve weights" --> weights["AppliedWeights<br/>salesUnits / stock / profitMargin / daysInStock"]
+    weights -- "4. aggregate, compute weightedScore, sort desc, skip/limit" --> store
+    store -- "5. ranked page of products" --> api
+    api -- "6. 200 ProductDTO[] + X-Total-Count" --> shopper
+
+    shopper -. "invalid / negative weight or bad page" .-> api
+    api -. "400 Bad Request" .-> shopper
+
+    shopper -. "GET /products/{internalId}" .-> api
+    api -. "find one product (404 if missing)" .-> store
+```
 
 ---
 
@@ -102,13 +120,17 @@ At **camila.shopping**, the need to improve the organization and presentation of
 The diversity of products on **camila.shopping** is impressive, but the way they are presented can be improved. The task is to organize these products effectively within their respective categories to make it easier for customers to search.
 
 **Solution:**
-The proposed solution is a classification algorithm that uses a weighted combination of metrics, in this case: the number of units sold and the stock ratio. The weighting will assign, for example, 80% weight to the number of units sold. The remaining 20% will be assigned to the stock ratio, these weights being variable in each query.
+The proposed solution is a classification algorithm that uses a weighted combination of metrics: number of units sold, stock ratio (average stock across sizes), profit margin and days in stock. The caller chooses the weights in each query, e.g. `salesUnits=0.7&stock=0.1&profitMargin=0.1&daysInStock=0.1`; the product score is the sum of each metric multiplied by its weight, and the catalog is returned sorted by that score in descending order.
 
 **Presentation of Results:**
-The organized information will be exposed through a REST API. This interface will provide an efficient means to access the list of products sorted according to the defined metrics.
+The organized information is exposed through the API, primarily REST:
+
+- `GET /products` — query parameters carry the metric weights plus pagination (`page`, default `0`; `size`, default `10`). The response returns the ranked page and a `X-Total-Count` header with the unpaged total.
+- `GET /products/{internalId}` — returns a single product; `404` when it does not exist.
+- Invalid or negative weights, a non-numeric weight or an invalid page/size produce `400 Bad Request`.
 
 **Implementation:**
-The algorithm will be integrated into the **camila.shopping** infrastructure and will communicate with existing systems to collect sales and stock data. Classified information will be available for consumption through an API, providing users with easy and direct access to organized products.
+The use case is implemented in the hexagonal core: `ProductRestAdapter` receives the request, `DefaultProductUseCase.sortByMetricsWeights` parses the criteria (`ProductSortCriteria`) and resolves the weights (`ProductWeightResolver`), and the `ProductRepository` port is implemented by a MongoDB or Couchbase adapter that computes the weighted score and applies sort, skip and limit. Everything is reactive (`Mono`/`Flux`), and the optional cache decorator sits in front of the repository.
 
 **Expected Impact:**
 With this improvement, it is expected to optimize the user experience, increase efficiency in product search and increase customer satisfaction at **camila.shopping**. Implementing the ranking algorithm is a strategic step to stay ahead in the competitive world of e-commerce.
@@ -161,6 +183,7 @@ Product data sample:
 | [camila-admin](/camila-admin)               | Contains a services manager (UI)                                 |
 | [camila-orchestrator](/camila-orchestrator) | Contains configuration as code to orchestrate project deployment |
 | [camila-performance](/camila-performance)   | Contains performance tests of the projects                       |
+| [camila-coverage-jacoco](/camila-coverage-jacoco) | Aggregates JaCoCo coverage across all modules             |
 
 ### Diagrams
 

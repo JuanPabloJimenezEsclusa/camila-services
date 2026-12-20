@@ -25,7 +25,7 @@ SPRING_PROFILES_ACTIVE=int mvn --no-transfer-progress --batch-mode \
 SPRING_PROFILES_ACTIVE=int mvn compile jib:dockerBuild \
   -P jib \
   -Dmaven.test.skip=true \
-  -f ../../../../../../camila-product-api/camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot/pom.xml
+  -f ../../../../../../camila-product-api/camila-product-api-bootstrap/pom.xml
 
 echo -e "${SEPARATOR} 🔨 Tag and push the image in local registry. ${SEPARATOR}"
 docker tag docker.io/library/camila-product-api-serveless:1.0.0 kind-registry:5000/camila-product-api-serveless:1.0.0

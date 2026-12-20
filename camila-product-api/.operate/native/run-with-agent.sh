@@ -7,9 +7,9 @@ set -o nounset # Do not allow use of undefined vars. Use ${VAR:-} to use an unde
 if [[ "${debug:-}" == "true" ]]; then set -o xtrace; fi  # enable debug mode.
 
 dirname="$(dirname "$0")"
-cd "${dirname}/../../camila-product-api-infrastructure/driving/camila-product-api-infrastructure-boot" || exit 1
+cd "${dirname}/../../camila-product-api-bootstrap" || exit 1
 
-APP_NAME="camila-product-api-infrastructure-boot"
+APP_NAME="camila-product-api-bootstrap"
 VERSION="1.0.0"
 JAR_FILE="target/${APP_NAME}-${VERSION}.jar"
 CONFIG_DIR="src/main/resources/META-INF/native-image"
@@ -68,7 +68,7 @@ echo ""
 read -p "Press Enter to continue..."
 
 echo "Starting dependent services with Docker Compose..."
-docker compose -f ../../../../camila-orchestrator/dev/compose/docker-compose-spring-boot.yml up -d
+docker compose -f ../../camila-orchestrator/dev/compose/docker-compose-spring-boot.yml up -d
 
 echo "Run the application with the agent"
 java -agentlib:native-image-agent=$AGENT_OPTIONS \
@@ -78,7 +78,7 @@ java -agentlib:native-image-agent=$AGENT_OPTIONS \
 JAVA_EXIT_CODE=$?
 
 echo "Stopping dependent services... (${JAVA_EXIT_CODE})"
-docker compose -f ../../../../camila-orchestrator/dev/compose/docker-compose-spring-boot.yml down
+docker compose -f ../../camila-orchestrator/dev/compose/docker-compose-spring-boot.yml down
 
 echo ""
 echo "=================================================="
