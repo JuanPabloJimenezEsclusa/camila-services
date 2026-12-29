@@ -81,7 +81,7 @@
     <opentelemetry-instrumentation.version>2.34.0</opentelemetry-instrumentation.version>
 
     <!-- API -->
-    <springdoc-openapi.version>3.3.0</springdoc-openapi.version>
+    <springdoc-openapi.version>3.3.1</springdoc-openapi.version>
     <graphql-java.version>26.2</graphql-java.version>
     <graphql-java-extended-scalars.version>24.1</graphql-java-extended-scalars.version>
 
@@ -106,11 +106,11 @@
     <!-- Quality -->
     <chaos-monkey-spring-boot.version>4.0.0</chaos-monkey-spring-boot.version>
     <jspecify.version>1.0.1</jspecify.version>
-    <mapstruct.version>1.6.3</mapstruct.version>
+    <mapstruct.version>1.7.0</mapstruct.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
     <snakeyaml.version>2.6</snakeyaml.version>
     <error_prone_core.version>2.54.0</error_prone_core.version>
-    <pitest-maven.version>1.31.0</pitest-maven.version>
+    <pitest-maven.version>1.31.1</pitest-maven.version>
     <checkstyle.version>14.5.0</checkstyle.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
@@ -130,7 +130,7 @@
     <maven-project-info-reports-plugin.version>3.9.0</maven-project-info-reports-plugin.version>
     <flatten-maven-plugin.version>1.7.3</flatten-maven-plugin.version>
     <git-commit-id-maven-plugin.version>10.1.1</git-commit-id-maven-plugin.version>
-    <openapi-generator-maven-plugin.version>7.28.0</openapi-generator-maven-plugin.version>
+    <openapi-generator-maven-plugin.version>7.29.0</openapi-generator-maven-plugin.version>
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
