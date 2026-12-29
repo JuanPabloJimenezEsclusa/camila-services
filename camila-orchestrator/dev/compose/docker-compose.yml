@@ -176,7 +176,7 @@ services:
     networks:
       camila_product_network:
   couchbase:
-    image: couchbase/server:8.0.4
+    image: couchbase/server:8.0.5
     container_name: camila-couchbase-product-db
     hostname: couchbase
     restart: on-failure:5
@@ -485,7 +485,7 @@ services:
     networks:
       camila_product_network:
   grafana:
-    image: grafana/grafana:13.4.0
+    image: grafana/grafana:13.4.1
     container_name: grafana
     hostname: grafana
     restart: unless-stopped
